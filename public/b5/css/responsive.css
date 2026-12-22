@@ -1,0 +1,1274 @@
+/* ================================= */
+/* --------- Responsive CSS -------- */
+/* ================================= */
+@media (max-width:1199px) {
+	.padding-top-50 {
+	  padding-top: 20px;
+	}
+	
+	/*-- Enrollment --*/
+	
+	
+	/*#the_best {
+	  margin-top: -2%;
+	}
+	#about_portfolio .about_gym_p.team_details ul {
+	  padding: 30px 0 0;
+	}*/
+	
+	/*.services-about-detail > p {
+	  padding-bottom: 22px;
+	}*/
+	
+	/*.Summit2018 .sum2018_Spon_PackageBox1{
+		height: 230px;
+	}
+	
+	.Summit2018 .sum2018_Spon_PackageBox2{
+		height: 290px;
+	}*/
+	
+	
+}
+@media (max-width:1170px) {
+	/*nav.navbar.bootsnav ul.nav > li > a {
+		font-size: 0.9em;
+		font-weight:600;
+	}*/
+	
+	/*.left_news .logistic_news_detail > p {
+	  padding:18px 0;
+	  font-size: 11px;
+	}
+	.logistic_news_detail h3 a {
+	  font-size: 11px;
+	}
+	.logistic_news_detail p {
+	  padding: 17px 0;
+	  font-size: 11px;
+	}*/
+	
+	/*-- Assessment --*/
+	.AboutUs .Assessment .arrow_box {
+		margin-left: 200px;
+		margin-right: 200px;
+	}
+	
+}
+@media (max-width: 992px) {
+	
+	#header-bottom .get-tech-line {
+		display: none;
+	}
+	#header-bottom .get-tuch {
+		padding:0 15px;
+		display:inline-block;
+	}
+	nav.navbar.bootsnav .navbar-header {
+	  margin-top: -15px;
+	}
+	
+	nav.navbar.bootsnav .navbar-brand {
+		float:left !important;
+	}
+	nav.navbar.bootsnav .navbar-brand {
+		padding:4px 0;
+	}
+	nav.navbar.bootsnav .navbar-brand > img {
+		/*width:120px;*/
+		width:250px;
+	}
+	nav.navbar.bootsnav.navbar-sticky .navbar-brand {
+		display: inline-block;
+	}
+	nav.navbar.bootsnav ul.nav > li > a {	
+		color:#ffffff;
+	}
+	#header-top_1 nav.navbar.bootsnav .navbar-toggle{
+		color: #fff;
+		background-color:#964DA7;
+		padding:8px 15px;
+		margin-bottom:20px;
+		margin-top:33px;
+	}
+	
+	#header-top_1 nav.navbar.bootsnav.sticked {
+		/*background:#964da7;*/
+		background:#ffffff;
+		border-bottom: 2px solid #964da7;
+	}
+	
+	#header-bottom {
+		display: none;
+	}
+	
+	#header-bottom .logo_hkrma {
+		display: none;
+	}
+	
+	#header-bottom .logo_sep {
+		display: none;
+	}
+	
+	#header-bottom .logo_snc {
+		display: none;
+	}
+	
+	.top_right_wrap li.top_contact{
+		display: none; 
+	}
+	
+	.top_right_wrap li.top_lang_en{
+		display: none;
+	}
+	
+	.top_right_wrap li.top_lang_ch{
+		display: none;
+	}
+	
+	.navbar-brand.mobile-logo {
+		display: inline-block;
+	}
+	
+	nav.navbar.bootsnav .mobile_mainnav {
+		display: block;
+	}
+	
+	nav.navbar.bootsnav .mobile_mainnav .lang_nav{
+		display: inline-block;
+		margin-top: 10px;
+		margin-right: 10px;
+		padding: 8px 0px;
+		width: 40px;
+		color: #ffffff;
+		text-align: center;
+		border: 1px solid #ffffff;
+	}
+	
+	nav.navbar.bootsnav .mobile_mainnav .lang_nav a{
+		color: #ffffff;
+	}
+	
+	
+	nav.navbar.bootsnav .navbar-brand.mobile-logo {
+	  float: left !important;
+	  display: inline-block;
+	  padding: 30px 0 0;
+	  padding-left: 20px;
+	}
+	nav.navbar.bootsnav .navbar-collapse {
+	  /*background: #fff;*/
+	  background: #5a5a5a;
+	}
+	.nav_1 .navbar-nav > li {
+		display:block;
+	}
+	nav.navbar.bootsnav ul.nav > li > a {
+		padding: 5px 0;
+		margin:0;
+		border-bottom:none;
+	}
+	.nav_1 .navbar-nav {
+		text-align: left;
+	}
+	
+	.sticked .navbar-brand > img {
+	  margin: 2px auto 0;
+	}
+	
+	
+	
+	/*#header-top_2 .navbar > .container .navbar-brand, #header-top_2 .navbar > .container-fluid .navbar-brand {
+	  position: relative;
+	  top: 15px;
+	}
+	#header-top_4 nav.navbar.navbar-inverse.bootsnav.navbar-transparent.dark, 
+	#header-top_4 nav.navbar.bootsnav.navbar-transparent.dark {
+	  background-color: #fff;
+	}
+	#header-top_4 .wrap-sticky .nav.navbar-nav.navbar-right {
+	  border-top: 1px solid rgba(255, 255, 255, 0.5);
+	  background: #fff;
+	}
+	#header-top_4 nav.navbar.bootsnav .navbar-nav > li > a {
+	  border:none;
+	}
+	#header-top_4 .cool-link_3 {
+	  display: block;
+	}
+	#header-top_4 nav.navbar.bootsnav .navbar-toggle {
+	  float: right;
+	  margin-right: 0;
+	  margin-top: 16px;
+	}
+	#header-top_4 .header_set {
+	  margin: 15px 0 18px;
+	}
+	#header-top_4 nav.navbar.bootsnav .navbar-toggle {
+	  margin-bottom: 20px !important;
+	}
+	#header-top_4 .wrap-sticky .navbar-brand {
+	  padding: 32px 0;
+	}*/
+	
+	/*#header-top_2 nav.navbar.bootsnav .navbar-toggle {
+	  float: right;
+	  margin-right: 0;
+	  margin-top:16px;
+	}*/
+	
+	/*#header-top_1 nav.navbar.bootsnav .navbar-toggle,
+	#header-top_3 nav.navbar.bootsnav .navbar-toggle,
+	#header-top-5 nav.navbar.bootsnav .navbar-toggle,
+	#header-top-8 nav.navbar.bootsnav .navbar-toggle,
+	#header-top_4 nav.navbar.bootsnav .navbar-toggle,
+	#header-top-9 nav.navbar.bootsnav .navbar-toggle,
+	#header-top_2 nav.navbar.bootsnav .navbar-toggle,
+	#header-top-6 nav.navbar.bootsnav .navbar-toggle{
+		color: #fff;
+		background-color:#5a5a5a;
+		padding:8px 15px;
+		margin-bottom:20px;
+		margin-top:33px;
+	}*/
+	/*#header-top_2 .wrap-sticky nav.navbar.bootsnav.sticked {
+	  height: auto;
+	}*/
+	/*#header-top_2 nav.navbar.bootsnav.no-background {
+	  background-color: #fff;
+	  height: auto;
+	}*/
+	
+	
+	
+	/*.logistic_news > img {
+	  width:auto;
+	  max-width:100%;
+	}
+	#header-top_3 nav.navbar.bootsnav .navbar-toggle {
+	  margin-bottom: 10px;
+	  margin-top: 15px;
+	}
+	#header-top_3 nav.navbar.bootsnav .navbar-toggle {
+	  float: left;
+	}
+	#header-top-5 nav.navbar.bootsnav .navbar-toggle {
+	  margin-top:24px;
+	}
+	#header-top-5 nav.navbar.bootsnav .navbar-nav {
+	  background: #fff;
+	}
+	#header-top-8 nav.navbar.bootsnav.navbar-transparent.white {
+	  background-color: #fff;
+	}
+	#header-top-8 nav.navbar.bootsnav .navbar-brand {
+	  padding:35px 0 0 0;
+	}
+	#header-top-8 nav.navbar.bootsnav .navbar-toggle {
+	  margin-top: 24px;
+	}
+	#header-top-8 nav.navbar.bootsnav.no-background.white .attr-nav > ul > li > a, 
+	#header-top-8 nav.navbar.bootsnav.navbar-transparent.white .attr-nav > ul > li > a, 
+	#header-top-8 nav.navbar.bootsnav.navbar-transparent.white ul.nav > li > a, 
+	#header-top-8 nav.navbar.bootsnav.no-background.white ul.nav > li > a {
+	  border-top: 2px solid #6f6f6f;
+	  color: #6f6f6f;
+	}
+	#header-top_4 .get-tuch {
+
+	  margin-left:18px;
+	}
+	.event-counter-event {
+	  text-align: center;
+	}
+	.voulnteer-img > img {
+		margin-top:30px;
+	}
+	.how-can-help-box{
+		margin-bottom:30px;
+	}
+	.upcoming-link .read-more {
+	  margin-right: 30px;
+	}
+	.item.partners_box a img {
+	  width: 100%;
+	}
+	#header-top-9 nav.navbar.bootsnav .navbar-brand {
+	  padding:34px 0 0;
+	}
+	*/
+	
+	/*
+	#header-top-9 nav.navbar.bootsnav .navbar-toggle {
+	  margin-bottom: 12px;
+	  margin-top:24px;
+	}
+	.counters-item {
+	  margin-bottom: 30px;
+	}
+	.special-services-img > img {
+	  width: 100%;
+	  margin-bottom:30px;
+	}	
+    #product-zoom {
+      border: 1px solid #eaeaea;
+      width: 100%;
+    }
+	.commerce_search > span {
+	  z-index: 0;
+	  top:10px;
+	}
+	.logistic_news > img {
+	  width:100%;
+	}
+	.left_news {
+	  margin-top: 35px;
+	}
+	.left_news .logistic_news_detail {
+	  padding:11px 30px;
+	}
+	.left_news .logistic_news_detail > p {
+	  padding:28px 0;
+	  font-size:16px;
+	}
+	.logistic_news_detail h3 a {
+	  font-size: 19px;
+	}
+	.logistic_news_detail p {
+	  padding:28px 0;
+	  font-size: 16px;
+	}
+	.upcoming-link > a > .fa {
+	  margin: 0 10px;
+	}
+	#header-top_7 nav.navbar.bootsnav .navbar-toggle {
+	  color:#fff;
+	}
+	.blog_but {
+	  display: none;
+	}
+	.blog_detail {
+	  margin-bottom: 50px;
+	}*/
+	
+}
+@media (max-width: 768px) {
+	
+	
+    .heading > p {
+      padding: 0 1%;
+    }
+	#header-top_1 .navbar.bootsnav .navbar-toggle {
+	  float: left;
+	  left: 15px;
+	  margin: 21px 0 10px;
+	  padding: 10px 16px;
+	  position: relative;
+	}
+	#header-top_1 .navbar-nav > li {
+		display: block;
+		float: none;
+	}
+	#header-top_1 nav.navbar.bootsnav .navbar-toggle {
+	  margin-top: 23px;
+	}
+	#header-top_1 .navbar-nav {
+		text-align: left;
+	}
+	.wrap-sticky nav.navbar.bootsnav {
+	  height: 70px;
+	}
+	nav.navbar.bootsnav .navbar-toggle {
+	  float: right;
+	  margin-right: 0;
+	  margin-top: -5px;
+	}
+	nav.navbar.bootsnav .navbar-toggle {
+		margin-top: 6px;
+	}
+	.tp-caption.tp-resizeme {
+		display:none;
+	}
+	.nav_1 > ul::before{
+		display:none;
+	}
+	.nav_1 > ul::after{
+		display:none;
+	}
+	.menu_button.pull-right {
+	  margin-top: 25px;
+	  width: 100%;
+	  text-align: center;
+	}
+	
+	.top-contact {
+	  margin-bottom: 8px;
+	  text-align: center;
+	}
+	.top_social-innaer {
+	  text-align: center;
+	}
+	
+	.padding_bottom {
+	  padding-bottom:40px;
+	}
+	.padding_top{
+	  padding-top:40px;
+	}
+	
+	#sidenav_large {display: none;}
+  	#sidenav_small {
+  		display: block;
+  		margin-left: 15px;
+		margin-right: 20px;
+		margin-bottom: 40px;
+  	}
+  	
+  	.btm_shortcut {
+		margin-top: 20px;
+		text-align: center;
+	}
+	
+	.btm_shortcut > li {
+  		width: 80px;
+	}
+	
+	.whatson_header {
+  		font-size: 2.0em;
+	}
+	
+	.inner-banner-detail .banner_header_row {
+		width: 70%;
+	}
+	
+	.inner-banner-detail .banner_mainheader {
+		/*width: 700px;*/
+		font-size: 2.8em;
+	}
+	
+	.inner-banner-detail .banner_subheader {
+		/*width: 700px;*/
+		font-size: 1.4em;
+	}
+	
+	.copyright_nav {
+		text-align: left;
+	}
+	
+	
+	
+	
+	/*-- Enrollment --*/
+	
+	
+	/*#HomeNews .news_wrap{
+		padding: 5px;
+	}
+	
+	#HomeNews .events_box{
+		margin-bottom: 10px;
+		padding-bottom: 15px;
+	}
+	
+	#HomeNews .video_wrap{
+		margin-bottom: 10px;
+	}
+	
+	#HomeNews .brochure_wrap{
+		margin-bottom: 10px;
+	}*/
+
+	
+	/*#header-top_3 nav.navbar.bootsnav .navbar-toggle {
+	  margin-top: 24px;
+	}*/
+	
+	/*.how_we_are_detail > p {
+	  padding: 30px 20px;
+	}
+	.tabs_img > img {
+	  width: 100%;
+	}
+	#logistic_team_slider .item .col-md-6:last-child {
+	  padding-left:15px;
+	}
+	#logistic_team_slider .item .col-md-6:first-child {
+	  padding-right: 15px;
+	}
+	.services-area .services-item {
+	  -webkit-transform: translateY(0px);
+	  -moz-transform: translateY(0px);
+	  -ms-transform: translateY(0px);
+	  -o-transform: translateY(0px);
+	  transform: translateY(0px);
+	}
+	.services-area {
+	  margin-top: 0;
+	}
+	.services-area .col-md-4 {
+	  padding:15px;
+	}
+	#header-top-6 .navbar-brand {
+	  padding: 30px 0;
+	}
+	#header-top-6 nav.navbar.bootsnav .navbar-toggle {
+	  margin-top: 23px;
+	}
+	#header-top_7 nav.navbar.bootsnav .navbar-header {
+	  margin-top:13px;
+	}
+	.blog_border {
+		display:none;
+	}
+	#header-top_7 nav.navbar.bootsnav .navbar-toggle {
+	  background-color: #d82c2e;
+	  padding: 10px 16px;
+	  margin: -9px 0 0 0;
+	}
+	.our_company_border {
+		display:none;
+	}
+	.company_text > h3 {
+	  padding: 18px 0 15px;
+	}
+	.footer-search .form-group .form-control {
+	  width: 70%;
+	}
+	.search-btn {
+	  width: 28%;
+	}
+	.about_gym_h > h2 {
+	  font-size: 80px;
+	}
+	#the_best_portfolio .counters-item {
+	  margin-bottom: 30px;
+	}
+	#header-top_7 nav.navbar.bootsnav.navbar-transparent.white {
+	  background-color:#fff;
+	}*/
+	/*.banner_detail > p {
+	  padding-top: 30px;
+	}
+	.services_detail.causes-box > a {
+	  padding: 10px 9px;
+	  display: inline-block;
+	}
+	.events-pic > img {
+	  margin: 15px 0;
+	}
+	#download .col-md-4:first-child{
+	  padding-right:15px;
+	}
+	#download .col-md-4:nth-child(2){
+	  padding:0 15px;
+	}
+	#download .col-md-4:nth-child(3){
+	  padding-left:15px;
+	}*/
+	
+  /*.review-tabs .nav-tabs > li {
+    display: block;
+    width: 100%;
+  }
+  #shop-section .shop-sidebar-box:first-child {
+    margin-top: 60px;
+  }*/
+  
+	/*.feature_detail {
+	  margin-bottom: 40px;
+	}
+	.pricing-box.highlight {
+	  top: 0;
+	  margin:30px 0;
+	}
+	.testinomial2_detail p::before {
+	  left:5px;
+	}
+	.testinomial2_detail p::after {
+	  right:5px;
+	}
+	.testinomial2_detail > p {
+	  padding: 0 2% 20px;
+	}
+	.item.partners_box a img {
+	  width: auto;
+	  margin: 0 auto;
+	}
+	.footer_news .item > img {
+	  width: 100%;
+	}
+	.parallax_detail > h3 {
+	  padding: 0 9%;
+	}
+	
+	.client_details .radar_news {
+  		font-size: 2.0em;
+	}
+	*/
+	/*.inner-banner-detail .banner_header {
+  		font-size: 3.0em;
+  		line-height: 25px;
+  		height:26px;
+	}*/
+	
+	
+	
+	/*.ThisRetail .blockquote{
+		padding: 0 20px;
+	}*/
+	
+	
+
+
+
+}
+
+@media (max-width: 767px) {
+	
+	.footer_top{
+		background-position:right bottom;
+		padding-top: 25px;
+		padding-bottom: 40px;
+	}
+	
+	.socialicons .share_header {
+		padding-top: 35px;
+	}
+	
+	.table_reminder {
+		display: block;
+		color: #4cc3ce;
+		font-size: 0.9em;
+		font-weight: bold;
+		text-align: left;
+	}
+	
+	.table-responsive {border-right: 3px dotted #989797;}
+	
+	/*-- Assessment --*/
+	.AboutUs .Assessment .arrow_box {
+		margin-left: 200px;
+		margin-right: 200px;
+	}
+	
+	.AboutUs .Assessment .arrow_txt {
+		text-align: center;
+	}
+	
+	/* -- Judging Criteria -- */
+
+	.AboutUs .MSP_Box {
+		margin: 5px 0px;
+		-webkit-border-radius: 8px; -moz-border-radius: 8px; border-radius: 8px;
+	}
+	
+	.AboutUs .MSP_Txt1 {
+		padding: 10px 10px;
+		font-size: 1.1em;
+	}
+	
+	/* -- Proposal -- */
+	.AboutUs .Proposal .PlusSign {
+		padding: 10px;
+	}
+	
+	
+	
+	/*-- Enrollment --*/
+	
+	
+	
+	/*#news .left_news .col-md-6:first-child {
+	  padding-right:15px;
+	}
+	.about_gym_img {
+	  margin-bottom: 30px;
+	}
+	.about_gym_h > h2 {
+	  font-size: 37px;
+	  letter-spacing: 0;
+	}
+	.blog_date {
+	  margin-bottom: 10px;
+	}
+	.inner_offer-detail > p {
+	  padding: 20px 0;
+	}
+	#bloghome_slider img {
+	  margin-top: 30px;
+	}*/
+	
+	
+}
+@media (max-width: 640px) {
+	#header-bottom .get-tuch {
+		display:inline-block;
+	}
+	
+	.get-tuch.text-left {
+		margin: 0px auto;
+		padding: 15px 0;
+		text-align: center;
+		display:block;
+	}
+	.top_icon_wrap {
+		margin: 0 auto;
+		text-align: center;
+	}
+	.header_top_text p {
+		padding: 15px 0;
+		text-align: center;
+	}
+	
+	.top_icon {
+		padding-left: 2px;
+		padding-right: 2px;
+	}
+	
+	.top_socials {
+		text-align: center;
+	}
+	
+	.top_right_wrap {
+		text-align: center;
+	}
+	
+	.top_right_wrap li.search_wrap{
+		padding-bottom: 8px;
+		/*float: left;*/
+	}
+	
+	.search-box .input-box input {
+		width: 320px;
+		padding: 0 15px 0 15px;
+		height: 40px;
+		font-size: 16px;
+	}
+	
+	.search-box {
+		height: 40px;
+	}
+	
+	
+	.footer_bottom .col-md-7 {
+	  text-align: center;
+	}
+	.footer_bottom .col-md-5 .socialicons {
+	  margin-top: 30px;
+	  text-align: center;
+	}
+	
+	.html5lightbox.content-vbtn-color-blue > img {
+	  width: 100%;
+	}
+	
+	.search-btn {
+	  width: 100%;
+	}
+	.footer-search .form-group .form-control {
+	  margin-left: 0;
+	  margin-right: 0;
+	  width: 100%;
+	}
+	
+	/* -- Enrollment -- */
+	.Enrollment .StepHeader{
+		padding-top: 7px;
+		height: 48px;
+		width: 50px;
+	}
+	
+	.Enrollment .StepTxt2{
+		width: 230px;
+		line-height: 110%;
+	}
+	
+	/* -- Breifing Session -- */
+	.Briefing .TimeRow {
+		border-bottom: 2px solid #837859;
+	}
+	
+	.Briefing .TimeTitle {
+		display: block;
+		padding: 8px 8px;
+		width: auto;
+		background: #f4d169;
+		font-weight: bold;
+	}
+	
+	.Briefing .TimeTxt {
+		display: block;
+		padding: 8px 8px;
+		background: #efe7cf;
+	}
+	
+	
+	
+
+	
+	/*#header-bottom .get-tuch:last-child {
+		display: none;
+	}
+	#header-bottom .get-tuch:nth-child(3) {
+		display: none;
+	}*/
+	
+	/*
+	.creative_detail {
+	  margin-bottom: 60px;
+	}
+	.counters-item {
+	  margin-bottom: 30px;
+	}*/
+	
+	/*#header-top_4 .get-tuch:nth-child(2) {
+	  display: none;
+	}
+	#header-top_4 .get-tuch {
+	  display: inline-block;
+	  margin-left: 0;
+	}
+	#header-top_4 .col-md-12 {
+	  text-align: center;
+	}
+	#header-top_4 nav.navbar.bootsnav .navbar-header {
+	  margin-top:0;
+	}
+	#header-top_4 .wrap-sticky .navbar-brand {
+	  padding: 18px 0;
+	}
+	#header-top_4 nav.navbar.bootsnav .navbar-toggle {
+	  margin-top: 3px;
+	}
+	#header-top_4 .header_set {
+	  margin: 0;
+	}
+	#about_gym .col-md-6 {
+	  text-align: center;
+	}
+	.gym_heading > h2::after {
+	  width: 100%;
+	}
+	.about_gym_h > h2 {
+	  font-size: 60px;
+	}
+	#header-top-commerce .cont_office {
+	  width: 100%;
+	}
+	#header-top-commerce .col-md-9 {
+	  text-align: center;
+	}
+	.commerce_links > li {
+	  padding-left: 5px;
+	  padding-right: 5px;
+	  margin: 15px 0;
+	}
+	.commerce_links li a {
+	  padding: 10px 0;
+	}
+	#header-top-5 .row {
+	  text-align: center;
+	}
+	.web_detail > h3 {
+	  font-size: 14px;
+	}
+	.blog_detail {
+	  margin-bottom: 30px;
+	}*/
+	
+	/*.banner_button a {
+	  display: block;
+	  margin: 6px 5px;
+	}
+	#footer-portfolio {
+	  text-align: center;
+	}
+	.footer-box {
+	  margin-top: 40px;
+	}*/
+	
+	/*.help-me-text > h2 {
+	  font-size: 69px;
+	}
+	.services_detail > h3 {
+	  font-size: 15px;
+	}
+	.tp-leftarrow, .tp-rightarrow {
+	  display: none;
+	}*/
+	
+	
+	
+	/* -------- Directors & Executive Committee -------- */
+	/*.Directors .board_name{
+		padding:  5px 10px 2px 10px;
+		border-bottom:0px dashed #c8bf9a;
+	}
+
+	.Directors .board_title{
+		padding:  2px 10px 5px 10px;
+	}*/
+	
+	
+	
+	
+}
+@media (max-width:579px) {
+	
+	
+	/*.parallax_detail > span::before {
+	  width:136px;
+	}
+	.parallax_detail > span::after {
+	  width:136px;
+	}
+	.parallax_detail > h2 {
+	  font-size:32px;
+	}
+	.parallax_detail > h3 {
+	  padding: 0 2%;
+	}	*/
+	
+	/*.inner-banner-detail {
+		padding-top: 
+	}*/
+	
+	/* --------- Home -------- */
+	.top_social-innaer a {
+  		border-top: 1px solid #ffffff;
+	}
+	
+	.btm_shortcut {
+		margin-top: 20px;
+		text-align: center;
+	}
+	
+	.btm_shortcut > li {
+  		width: 70px;
+	}
+	
+	#HomeTimeline{
+		background: #e3e4e5;
+	}
+	
+	#HomeTimeline .MainTitle{
+		padding-bottom: 0px;
+		font-size: 2.6em;
+	}
+	
+	#HomeTimeline .TimeLine_Desktop{
+		display: none;
+	}
+	
+	#HomeTimeline .TimeLine_Mobile{
+		display: block;
+	}
+	
+	#HomeNews .News_Box{
+		margin-bottom: 30px;
+	}
+
+	
+	/* --------- Content -------- */
+	/*.inner-banner-detail .banner_header {
+  		font-size: 2.0em;
+  		font-weight: bold;
+  		line-height: 25px;
+  		height:26px;
+	}*/
+	
+	.inner-banner-detail .banner_header_row {
+		width: 90%;
+	}
+	
+	 .inner-banner-detail .banner_mainheader {
+		/*width: 300px;*/
+		font-size: 2.4em;
+	}
+
+	.inner-banner-detail .banner_subheader {
+		/*width: 300px;*/
+		font-size: 1.4em;
+	}
+	
+	
+	.Application .App_Online_Box {
+		display: block;
+	}
+	
+	.Application .App_Online_Box .btn_top {
+		font-size: 2.0em;
+	}
+
+	.Application .App_Online_Box .btn_btm {
+		padding-left: 40px;
+		font-size: 1.6em;
+	}
+	
+	.Application .App_Online_Box .btn_left_part {
+		padding: 5px 25px;
+	}
+	
+	.Application .App_Online_Box .btn_right_part {
+		padding: 15px 10px;
+		font-size: 0.8em;
+	}
+	
+	/*-- Assessment --*/
+	.AboutUs .Assessment .arrow_box {
+		margin-left: 30px;
+		margin-right: 30px;
+	}
+	
+	
+	/* --------- This is Retail -------- */
+	/*.ThisRetail .retail_box{
+		font-size: 1.1em;
+	}
+	.ThisRetail .retail_img_box{
+		width: 30%;
+	}
+	.ThisRetail .retail_txt{
+		padding-left: 10px;
+	}
+	
+	.ThisRetail .retail_txt_big{
+		font-size: 1.3em;
+	}*/
+	
+	/* --------- Directory -------- */
+	/*#dir_member .fm_com_logowrap {text-align: left;}
+	#dir_member .am_logo_wrap {text-align: left;}
+	#dir_member .eshopmem_logowrap {text-align: left;}*/
+
+}
+@media (max-width: 370px) {
+	/*#header-top_4 .get-tuch:nth-child(2) {
+	  display: none;
+	}
+	#header-top_4 .get-tuch:nth-child(3) {
+	  display: none;
+	}
+	.commerce_heading > h2 {
+	  font-size: 18px;
+	}
+	.commerce_heading > h2::after {
+	  border-width: 40px;
+	  right: -40px;
+	}
+	.parallax_detail > span::before {
+	  width:96px;
+	}
+	.parallax_detail > span::after {
+	  width:96px;
+	}
+	.parallax_detail > h2 {
+	  font-size:22px;
+	}*/
+
+}	
+
+
+
+
+/*--- Home Slider---*/
+/*@media only screen and (min-width: 1201px) {*/
+@media only screen and (min-width: 1201px) and (max-width: 1370px) {
+	#main-slide .item {
+    		/*margin-top: 50px;
+    		min-height: 480px;
+    		background-position: 0% 0%;
+    		-webkit-background-size: 100%;
+    		background-size: 100%;
+    		background-repeat: no-repeat;*/
+    		-webkit-backface-visibility: hidden;
+	}
+
+	#main-slide .item img {
+    		/*min-width: 1920px;
+    		-webkit-backface-visibility: hidden;*/
+	}
+	
+	.carousel-caption {
+    		/*bottom: 0px;*/
+    		padding: 5px 0px;
+	} 
+	.carousel-inner>.item > .carousel-caption > h1{
+    		font-size: 40px;
+	}
+	/*.carousel-inner>.item > .carousel-caption > h3{
+    		font-size: 30px;
+    		line-height: 1em;
+    		margin-bottom: 40px;
+	}*/
+	.carousel-inner>.item > .carousel-caption > a{ margin-bottom:20%;}
+}
+
+/* Medium Layout: 1280px. */
+@media only screen and (min-width: 992px) and (max-width: 1200px) { 
+	#main-slide .item {
+    		/*margin-top: 60px;
+    		min-height: 370px;
+    		background-position: 0% 0%;
+    		-webkit-background-size: 100%;
+    		background-size: 100%;
+    		background-repeat: no-repeat;
+    		-webkit-backface-visibility: hidden;*/
+	}
+
+	#main-slide .item img {
+    		/*min-width: 1920px;
+    		-webkit-backface-visibility: hidden;*/
+	}
+	
+	.carousel-caption {
+    		/*bottom: 0px;*/
+    		padding: 5px 0px;
+	} 
+	.carousel-inner>.item > .carousel-caption > h1{
+		font-size: 40px;
+	}
+	.carousel-inner>.item > .carousel-caption > h3{
+		font-style: italic;
+    		font-size: 28px;
+    		line-height: 1em;
+    		margin-bottom: 40px;
+	}
+	.carousel-inner>.item > .carousel-caption > a{ margin-bottom:20%;}
+}
+
+
+/* Tablet Layout: 768px. */
+@media only screen and (min-width: 769px) and (max-width: 991px) { 
+	#main-slide .item {
+    		/*margin-top: 70px;
+    		min-height: 290px;
+    		background-position: 0% 0%;
+    		-webkit-background-size: 100%;
+    		background-size: 100%;
+    		background-repeat: no-repeat;
+    		-webkit-backface-visibility: hidden;*/
+	}
+
+	#main-slide .item img {
+    		/*min-width: 1920px;
+    		-webkit-backface-visibility: hidden;*/
+	}
+	
+	.carousel-inner>.item > .carousel-caption{
+    		/*bottom: 0px;*/
+    		padding: 5px 0px;
+    		font-size: 30px;
+	} 
+	
+	/*.carousel-inner>.item > .carousel-caption > h3{
+		font-style: italic;
+    		font-size: 25px;
+    		line-height: 1em;
+    		margin-bottom: 40px;
+	}*/
+}
+
+/* Mobile Layout: 320px. */
+@media only screen and (min-width: 641px) and (max-width: 768px) { 
+    #main-slide .item {
+    		/*margin-top: 70px;
+    		min-height: 290px;
+    		background-position: 0% 0%;
+    		-webkit-background-size: 100%;
+    		background-size: 100%;
+    		background-repeat: no-repeat;
+    		-webkit-backface-visibility: hidden;*/
+	}
+
+	#main-slide .item img {
+    		/*min-width: 1920px;
+    		-webkit-backface-visibility: hidden;*/
+	}
+    
+    .carousel-inner>.item > .carousel-caption{
+        /*bottom: 0px;*/
+    		padding: 5px 0px;
+    		font-size: 20px;
+    }    
+    /*.carousel-inner>.item > .carousel-caption > h1{
+        font-size: 30px;
+    }
+    .carousel-inner>.item > .carousel-caption > h3{
+        font-style: italic;
+        font-size: 15px;
+        line-height: 1em;
+        margin-bottom: 30px;
+    }*/
+}
+
+
+/* Wide Mobile Layout: 480px. */
+@media only screen and (min-width: 481px) and (max-width: 640px) { 
+	.carousel-inner>.item > .carousel-caption{
+    		/*bottom: 0px;*/
+    		padding: 5px 0px;
+	} 
+	
+	.carousel-inner>.item > .carousel-caption{
+        /*bottom: 0px;*/
+    		padding: 5px 0px;
+    		font-size: 20px;
+    }    
+	/*.carousel-inner>.item > .carousel-caption > h1{
+		font-size: 30px;
+	}*/
+	/*.carousel-inner>.item > .carousel-caption > h3{
+		font-style: italic;
+    		font-size: 15px;
+    		line-height: 1em;
+    		margin-bottom: 30px;
+	}*/
+}
+
+
+@media only screen and (max-width: 480px){
+	#main-slide .item {
+    		/*margin-top: 70px;
+    		min-height: 150px;
+    		background-position: 0% 0%;
+    		-webkit-background-size: 100%;
+    		background-size: 100%;
+    		background-repeat: no-repeat;
+    		-webkit-backface-visibility: hidden;*/
+	}
+
+	#main-slide .item img {
+    		/*min-width: 1920px;
+    		-webkit-backface-visibility: hidden;*/
+	}
+
+	.carousel-inner>.item > .carousel-caption{
+    		/*bottom: 0px;*/
+    		padding: 5px 0px;
+    		font-size: 20px;
+	}    
+	/*.carousel-inner>.item > .carousel-caption > h1{
+    		font-size: 16px;
+    		line-height: 70%;
+	}*/
+	/*.carousel-inner>.item > .carousel-caption > h3{
+    		font-style: italic;
+    		font-size: 14px;
+    		line-height: 1em;
+    		margin-bottom: 20px;
+	}*/
+	.carousel-caption .btn{
+    		margin-bottom: 20px;
+	}
+	#main-slide .item {
+    		/*min-height: 300px;*/
+    		min-width: 100%;
+	}
+
+	#main-slide .item img {
+
+	}
+}
+	
+	
